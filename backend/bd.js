@@ -1,6 +1,6 @@
-const mysql = require("mysql12");
+const mysql = require("mysql2");
 
-const conexion = mysql.Connection({
+const conexion = mysql.createConnection({
     host: "localhost",
     user: "root",
     password: "Jhve10.",
